@@ -159,7 +159,7 @@ def _print_json(payload: Any) -> None:
 
 
 def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(prog="ln-monitor")
+    parser = argparse.ArgumentParser()
     subparsers = parser.add_subparsers(dest="command", required=True)
 
     monitor_list = subparsers.add_parser("monitor-list", help="List existing Parallel monitors.")
@@ -180,8 +180,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
 
     signal_search = subparsers.add_parser(
-        "signal-search",
-        aliases=["linkedin-signal-search"],
+        "linkedin-signal-search",
         help="Run one-shot discovery for ICP conversation signals and save CSV/JSON review files.",
     )
     signal_search.add_argument("--output-dir", default="exports/linkedin_signals")
@@ -191,8 +190,7 @@ def build_parser() -> argparse.ArgumentParser:
     signal_search.add_argument("--linkedin-only", action="store_true")
 
     signal_bootstrap = subparsers.add_parser(
-        "monitor-bootstrap",
-        aliases=["linkedin-monitor-bootstrap"],
+        "linkedin-monitor-bootstrap",
         help="Create the default pack of daily ICP signal monitors.",
     )
     signal_bootstrap.add_argument("--frequency", default="1d", help="Monitor frequency, for example 1d or 12h.")
@@ -205,8 +203,7 @@ def build_parser() -> argparse.ArgumentParser:
     signal_bootstrap.add_argument("--dry-run", action="store_true")
 
     conversation_brief = subparsers.add_parser(
-        "conversation-brief",
-        aliases=["linkedin-conversation-brief"],
+        "linkedin-conversation-brief",
         help="Poll LinkedIn ICP monitors, score events for quality, and write a daily brief.",
     )
     conversation_brief.add_argument("--output-dir", default=None)
@@ -222,8 +219,7 @@ def build_parser() -> argparse.ArgumentParser:
     conversation_brief.add_argument("--format", choices=["json", "markdown"], default="markdown")
 
     conversation_feedback = subparsers.add_parser(
-        "conversation-feedback",
-        aliases=["linkedin-conversation-feedback"],
+        "linkedin-conversation-feedback",
         help="Record accepted/rejected feedback so future LinkedIn briefs improve.",
     )
     conversation_feedback.add_argument("--url", required=True)
@@ -259,7 +255,7 @@ def main(argv: list[str] | None = None) -> int:
             )
         )
         return 0
-    if args.command in {"signal-search", "linkedin-signal-search"}:
+    if args.command == "linkedin-signal-search":
         _print_json(
             run_signal_search(
                 output_dir=args.output_dir,
@@ -270,7 +266,7 @@ def main(argv: list[str] | None = None) -> int:
             )
         )
         return 0
-    if args.command in {"monitor-bootstrap", "linkedin-monitor-bootstrap"}:
+    if args.command == "linkedin-monitor-bootstrap":
         _print_json(
             run_monitor_bootstrap(
                 frequency=args.frequency,
@@ -284,7 +280,7 @@ def main(argv: list[str] | None = None) -> int:
             )
         )
         return 0
-    if args.command in {"conversation-brief", "linkedin-conversation-brief"}:
+    if args.command == "linkedin-conversation-brief":
         payload = run_conversation_brief(
             output_dir=args.output_dir,
             state_path=args.state_path,
@@ -302,7 +298,7 @@ def main(argv: list[str] | None = None) -> int:
         else:
             print(render_markdown_brief(LinkedInConversationBrief.model_validate(payload)), end="")
         return 0
-    if args.command in {"conversation-feedback", "linkedin-conversation-feedback"}:
+    if args.command == "linkedin-conversation-feedback":
         _print_json(
             run_conversation_feedback(
                 url=args.url,

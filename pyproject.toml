@@ -10,7 +10,7 @@ dependencies = [
 ]
 
 [project.scripts]
-ln-monitor = "ln_monitor.cli:main"
+prospect-engine = "ln_monitor.cli:main"
 
 [dependency-groups]
 dev = [
