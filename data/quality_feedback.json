@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "notes": "Seeded from user feedback: the Zerina Zimic and Gaeton Panfili conversations were useful; jobs, vendor pieces, workshops, market articles, and generic investor posts were not.",
+  "examples": [
+    {
+      "url": "https://linkedin.com/posts/gaeton-panfili-041937271_most-lower-middle-market-buyers-do-not-have-activity-7464374714736537600-YUMY",
+      "label": "accepted",
+      "reason": "Good buyer-adjacent conversation: lower-middle-market buyers, CRM volume, precision/filtering pain.",
+      "added_at": "2026-05-27T00:00:00+00:00"
+    },
+    {
+      "url": "https://linkedin.com/posts/zerina-zimic_a-founder-once-told-me-i-dont-even-know-activity-7463589034754412545-JupG",
+      "label": "accepted",
+      "reason": "Good placement-agent/GP pain: outdated investor databases and manual LP outreach.",
+      "added_at": "2026-05-27T00:00:00+00:00"
+    },
+    {
+      "url": "https://alejandrocremades.com/why-investors-forget-most-startup-pitches-within-24-hours",
+      "label": "rejected",
+      "reason": "Generic market article, not a LinkedIn conversation to reply to.",
+      "added_at": "2026-05-27T00:00:00+00:00"
+    },
+    {
+      "url": "https://forbes.com/councils/forbesfinancecouncil/2026/05/21/why-operational-ai-is-quietly-becoming-an-investment-category",
+      "label": "rejected",
+      "reason": "Market trend article, not a prospect conversation.",
+      "added_at": "2026-05-27T00:00:00+00:00"
+    },
+    {
+      "url": "https://linkedin.com/jobs/view/private-equity-analyst-remote-at-dark-alpha-capital-llc-4413621810",
+      "label": "rejected",
+      "reason": "Job post, not a LinkedIn conversation.",
+      "added_at": "2026-05-27T00:00:00+00:00"
+    },
+    {
+      "url": "https://linkedin.com/jobs/view/vp-investment-sales-at-senwell-senior-investment-advisors-4417717681",
+      "label": "rejected",
+      "reason": "Job post, not a conversation to reply to.",
+      "added_at": "2026-05-27T00:00:00+00:00"
+    },
+    {
+      "url": "https://linkedin.com/posts/finacplus_privateequity-dealorigination-investmentanalysis-activity-7463235256624558080-jeI4",
+      "label": "rejected",
+      "reason": "Company/vendor post, not high-quality prospect conversation.",
+      "added_at": "2026-05-27T00:00:00+00:00"
+    },
+    {
+      "url": "https://linkedin.com/posts/gokulrajaram1_heard-from-a-growth-investor-if-companies-activity-7465138334332465154-IDqM",
+      "label": "rejected",
+      "reason": "Too indirect/generic; not a concrete CRM or workflow pain conversation.",
+      "added_at": "2026-05-27T00:00:00+00:00"
+    },
+    {
+      "url": "https://linkedin.com/posts/ignacioprma_i-am-giving-gps-and-fund-managers-the-full-activity-7464986242217144320--wUQ",
+      "label": "rejected",
+      "reason": "Vendor-style offer/CTA rather than the kind of conversation to prioritize.",
+      "added_at": "2026-05-27T00:00:00+00:00"
+    },
+    {
+      "url": "https://linkedin.com/posts/savannahfeder_building-product-is-the-easy-part-getting-activity-7463288532510552064-SU6r",
+      "label": "rejected",
+      "reason": "Product update, not an ICP pain conversation.",
+      "added_at": "2026-05-27T00:00:00+00:00"
+    },
+    {
+      "url": "https://santandercareers.com/job/miami/sr-direct-private-investment-associate/1771/95406556176",
+      "label": "rejected",
+      "reason": "Career page, not LinkedIn conversation.",
+      "added_at": "2026-05-27T00:00:00+00:00"
+    },
+    {
+      "url": "https://thesisdriven.com/letters/new-workshop-ai-in-capital-raising",
+      "label": "rejected",
+      "reason": "Workshop/vendor content, not a prospect conversation.",
+      "added_at": "2026-05-27T00:00:00+00:00"
+    }
+  ],
+  "positive_terms": [
+    "outdated databases",
+    "stale databases",
+    "precision problem",
+    "large crms",
+    "hundreds of contacts",
+    "cognitive overload",
+    "manual outreach",
+    "manual filtering",
+    "deal teams",
+    "buyer list",
+    "investor database",
+    "lp list",
+    "filtering",
+    "prioritization",
+    "prioritisation",
+    "routing",
+    "crm overload"
+  ],
+  "negative_terms": [
+    "job posting",
+    "hiring trigger",
+    "role being recruited",
+    "posted a vp",
+    "posted a sr.",
+    "workshop",
+    "webinar",
+    "book a call",
+    "product update",
+    "request demo",
+    "provider",
+    "vendor",
+    "market validation",
+    "industry-level",
+    "market-level",
+    "buyer-adjacent signal",
+    "trend piece",
+    "career page"
+  ]
+}
